@@ -51,34 +51,53 @@ export default function HomePage() {
         }}
       />
 
-      {/* 1. Above-the-Fold Value Proposition Hero */}
-      <section className="mx-auto max-w-7xl px-6 pb-16 pt-20 md:pb-24 md:pt-28">
-        <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3.5 py-1 text-xs font-semibold text-sky-300">
-          <span>Noida, India • Global Enterprise &amp; Product Delivery</span>
-        </div>
+      {/* 1. Above-the-Fold Value Proposition Hero + Animated Banner */}
+      <section className="mx-auto max-w-7xl px-6 pb-16 pt-16 md:pb-24 md:pt-24">
+        <div className="grid items-center gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3.5 py-1 text-xs font-semibold text-sky-300">
+              <span>Noida, India • Global Enterprise &amp; Product Delivery</span>
+            </div>
 
-        <h1 className="mt-6 max-w-4xl text-4xl font-bold tracking-tight text-white sm:text-6xl sm:leading-[1.08]">
-          Engineering AI, cloud and commerce platforms that scale
-        </h1>
+            <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl sm:leading-[1.08]">
+              Engineering AI, cloud and commerce platforms that scale
+            </h1>
 
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
-          TekPillars is a Noida-based software team building production RAG systems, cloud-native
-          platforms and high-conversion digital products for enterprises and fast-growing brands.
-        </p>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
+              TekPillars is a Noida-based software team building production RAG systems, cloud-native
+              platforms and high-conversion digital products for enterprises and fast-growing brands.
+            </p>
 
-        <div className="mt-9 flex flex-wrap items-center gap-4">
-          <Link
-            href="/contact"
-            className="rounded-lg bg-sky-500 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
-          >
-            Start a Project
-          </Link>
-          <Link
-            href="#client-work"
-            className="rounded-lg border border-slate-700 bg-slate-900/60 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-slate-500"
-          >
-            See Our Work
-          </Link>
+            <div className="mt-9 flex flex-wrap items-center gap-4">
+              <Link
+                href="/contact"
+                className="rounded-lg bg-sky-500 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+              >
+                Start a Project
+              </Link>
+              <Link
+                href="#client-work"
+                className="rounded-lg border border-slate-700 bg-slate-900/60 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-slate-500"
+              >
+                See Our Work
+              </Link>
+            </div>
+          </div>
+
+          {/* White-Background Blue Animated Banner GIF */}
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-2xl shadow-sky-950/30">
+              <Image
+                src="/images/hero/banner-ai-cloud-commerce.gif"
+                alt="Animated white-and-blue enterprise AI, cloud, and commerce platform architecture"
+                width={800}
+                height={450}
+                unoptimized
+                priority
+                className="h-auto w-full rounded-xl object-cover"
+              />
+            </div>
+          </div>
         </div>
 
         {/* Proof Strip */}
@@ -174,7 +193,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. Richer B2B Engineering Solutions */}
+      {/* 3. Richer B2B Engineering Solutions with Custom Architecture Visuals */}
       <section className="border-t border-slate-800/80 bg-slate-900/40 py-20">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
@@ -200,26 +219,38 @@ export default function HomePage() {
               <Link
                 key={solution.slug}
                 href={`/solutions/${solution.slug}`}
-                className="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-950 p-7 transition hover:border-sky-500/60"
+                className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 transition hover:border-sky-500/60"
               >
                 <div>
-                  <h3 className="text-xl font-bold text-white group-hover:text-sky-400">
-                    {solution.title}
-                  </h3>
-                  <p className="mt-2 text-sm font-medium text-sky-300/90">{solution.tagline}</p>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-300">{solution.overview}</p>
+                  <div className="border-b border-slate-800/80 bg-slate-900/60">
+                    <Image
+                      src={solution.image}
+                      alt={solution.imageAlt}
+                      width={640}
+                      height={360}
+                      className="h-44 w-full object-cover transition duration-300 group-hover:scale-[1.02]"
+                    />
+                  </div>
 
-                  <ul className="mt-5 space-y-2 border-t border-slate-800/80 pt-4 text-xs text-slate-300">
-                    {solution.capabilities.map((cap) => (
-                      <li key={cap} className="flex items-start gap-2">
-                        <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400" />
-                        <span>{cap}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <div className="p-7">
+                    <h3 className="text-xl font-bold text-white group-hover:text-sky-400">
+                      {solution.title}
+                    </h3>
+                    <p className="mt-2 text-sm font-medium text-sky-300/90">{solution.tagline}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-slate-300">{solution.overview}</p>
+
+                    <ul className="mt-5 space-y-2 border-t border-slate-800/80 pt-4 text-xs text-slate-300">
+                      {solution.capabilities.map((cap) => (
+                        <li key={cap} className="flex items-start gap-2">
+                          <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400" />
+                          <span>{cap}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
 
-                <div className="mt-6 flex flex-wrap gap-2 pt-4">
+                <div className="flex flex-wrap gap-2 px-7 pb-7">
                   {solution.stack.map((tech) => (
                     <span
                       key={tech}
@@ -238,7 +269,6 @@ export default function HomePage() {
       {/* 4. Trust Signals: Leadership, Certifications & Engagement Models */}
       <section className="border-t border-slate-800/80 py-20">
         <div className="mx-auto max-w-7xl px-6">
-          {/* Leadership & Certifications Banner */}
           <div className="grid gap-8 rounded-2xl border border-slate-800 bg-slate-900/50 p-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <span className="text-xs font-semibold uppercase tracking-wider text-sky-400">
@@ -295,7 +325,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Testimonials Row */}
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {TESTIMONIALS.map((item) => (
               <figure
@@ -320,7 +349,6 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* Engagement Models */}
           <div className="mt-16">
             <h3 className="text-2xl font-bold text-white">Flexible Engagement Models</h3>
             <p className="mt-1 text-sm text-slate-400">
@@ -357,7 +385,6 @@ export default function HomePage() {
       {/* 5. FAQ + Direct Homepage Lead Form */}
       <section id="faq" className="border-t border-slate-800/80 bg-slate-900/30 py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12">
-          {/* FAQ Column */}
           <div className="lg:col-span-5">
             <span className="text-xs font-semibold uppercase tracking-wider text-sky-400">
               Frequently Asked Questions
@@ -386,7 +413,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Direct Inquiry Form Column */}
           <div className="lg:col-span-7">
             <div className="mb-4">
               <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
