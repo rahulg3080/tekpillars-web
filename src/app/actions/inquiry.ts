@@ -65,8 +65,8 @@ export async function submitInquiryAction(
     process.env.RESEND_FROM_EMAIL ?? "TekPillars Services <onboarding@resend.dev>";
   const internalRecipient =
     track === "B2B"
-      ? process.env.B2B_INBOX_EMAIL ?? "solutions@tekpillars.com"
-      : process.env.B2C_INBOX_EMAIL ?? "support@tekpillars.com";
+      ? process.env.B2B_INBOX_EMAIL ?? "solutions@tekpillars.in"
+      : process.env.B2C_INBOX_EMAIL ?? "support@tekpillars.in";
 
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);

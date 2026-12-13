@@ -14,5 +14,5 @@
 - Review `src/data/catalog.ts` (`PROOF_METRICS`, `TESTIMONIALS`, and client `outcomeMetric` lines) to confirm exact client numbers are approved for public display.
 
 ## 4. Resend Email Deliverability
-- [ ] Verify `tekpillars.com` in Resend and publish **SPF**, **DKIM**, and **DMARC** DNS records.
-- [ ] Set `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `B2B_INBOX_EMAIL`, and `B2C_INBOX_EMAIL` in hosting environment variables.
+- [ ] Verify `tekpillars.in` in Resend and publish **SPF**, **DKIM**, and **DMARC** DNS records.
+- [ ] Set `RESEND_API_KEY`, `RESEND_FROM_EMAIL` (`TekPillars Services <notifications@tekpillars.in>`), `B2B_INBOX_EMAIL` (`solutions@tekpillars.in`), and `B2C_INBOX_EMAIL` (`support@tekpillars.in`) in hosting environment variables.

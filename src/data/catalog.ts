@@ -4,8 +4,8 @@ export const SITE_CONFIG = {
   tagline: "Intelligent solutions",
   primaryDomain: "https://tekpillars.com",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://tekpillars.com",
-  email: "solutions@tekpillars.com",
-  supportEmail: "support@tekpillars.com",
+  email: "solutions@tekpillars.in",
+  supportEmail: "support@tekpillars.in",
   location: "Sector 62, Noida, Uttar Pradesh 201309, India",
   linkedinUrl: "https://www.linkedin.com/company/tekpillars-services",
   githubUrl: "https://github.com/rahulg3080",
@@ -296,77 +296,3 @@ export const B2C_PRODUCTS: ProductItem[] = [
       },
       {
         title: "Partner & Customer Mobile Experience",
-        description:
-          "Dedicated workflows for seamless consumer checkout, rescheduling, ratings, and partner payouts.",
-      },
-    ],
-    stack: ["React", "Node.js", "Mobile Apps", "REST APIs", "AWS"],
-  },
-  {
-    slug: "cube-software",
-    name: "Cube Software",
-    client: "Cube Software Pvt. Ltd.",
-    logo: "/images/clients/cube-software-logo.png",
-    logoAlt: "Cube Software Pvt. Ltd. contact center and telecom solutions logo",
-    logoBg: "slate",
-    segment: "Enterprise Telecom",
-    tagline: "Contact Center, Dialer & Telephony Software & Hardware Solutions",
-    outcomeMetric: "Powers multi-seat enterprise call floors with predictive dialing, voice logging & SIP/PRI integration.",
-    summary:
-      "Enterprise contact center suite combining predictive/auto dialers, compliance call recording, and integrated telecom/telephony software and hardware infrastructure.",
-    status: "Delivered",
-    targetUsers: ["BPO & Contact Centers", "Enterprise Sales & Support Floors", "Telecom Ops Teams"],
-    highlights: [
-      {
-        title: "Predictive & Auto-Dialer Engine",
-        description:
-          "High-throughput outbound and inbound call routing with IVR, ACD queues, and real-time agent supervisor dashboards.",
-      },
-      {
-        title: "Voice Logging & Call Recording",
-        description:
-          "Encrypted multi-channel call capture, instant search playback, and quality-audit compliance storage.",
-      },
-      {
-        title: "Telephony Software & Hardware Integration",
-        description:
-          "Seamless integration across SIP trunks, PRI/VoIP gateways, IP-PBX hardware, and CRM screen-pops.",
-      },
-    ],
-    stack: [".NET / C#", "VoIP / SIP", "Telephony Hardware", "SQL Server", "WebRTC"],
-  },
-  {
-    slug: "vibesay",
-    name: "Vibesay.in",
-    client: "Vibesay Wellness",
-    logo: "/images/clients/vibesay-logo.png",
-    logoAlt: "Vibesay Wellness D2C e-commerce storefront logo",
-    logoBg: "light",
-    segment: "D2C E-Commerce",
-    tagline: "Direct-to-Consumer (D2C) Wellness & Lifestyle E-Commerce Storefront",
-    outcomeMetric: "Mobile-first Shopify & Next.js storefront with technical SEO, cutting mobile load times by 40%+.",
-    summary:
-      "Conversion-focused D2C e-commerce storefront engineered for fast mobile shopping, technical SEO visibility, and seamless marketplace and checkout operations.",
-    status: "Delivered",
-    launchUrl: "https://vibesay.in",
-    targetUsers: ["D2C Online Shoppers", "Brand & Merchandising Teams", "Digital Growth Ops"],
-    highlights: [
-      {
-        title: "High-Speed D2C Storefront UX",
-        description:
-          "Mobile-first product discovery, rich product storytelling, and streamlined cart-to-checkout flows.",
-      },
-      {
-        title: "Technical SEO & Schema Architecture",
-        description:
-          "Structured product metadata, clean URL hierarchies, and Core Web Vitals optimization for organic growth.",
-      },
-      {
-        title: "Omnichannel & Analytics Readiness",
-        description:
-          "Integrated payment gateways, shipping logistics, and conversion event tracking across campaigns.",
-      },
-    ],
-    stack: ["Shopify", "Next.js / React", "Technical SEO", "Analytics & CRO"],
-  },
-];
