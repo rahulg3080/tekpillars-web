@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# Prevent duplicate-content indexing on staging netlify.app previews
+[context.production.environment]
+  NEXT_PUBLIC_SITE_URL = "https://tekpillars.netlify.app"
+
+[context.deploy-preview]
+  [context.deploy-preview.environment]
+    NEXT_PUBLIC_SITE_URL = "https://tekpillars.netlify.app"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
