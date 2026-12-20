@@ -63,7 +63,7 @@ export function EngineeringRoadmapTimeline() {
     <div className="relative mt-12">
       <div
         aria-hidden="true"
-        className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-emerald-400 via-emerald-300 to-emerald-500/30 md:left-1/2 md:-translate-x-1/2"
+        className="spine-beam absolute bottom-2 left-5 top-2 w-1 rounded-full md:left-1/2 md:-translate-x-1/2"
       />
 
       <div className="space-y-8">
@@ -80,7 +80,7 @@ export function EngineeringRoadmapTimeline() {
                   aria-label={`Focus step ${stage.step}: ${stage.title}`}
                   className={`absolute left-0 z-10 flex h-11 w-11 items-center justify-center rounded-full border font-mono text-xs font-bold transition md:left-1/2 md:-translate-x-1/2 ${
                     isSelected
-                      ? "scale-110 border-emerald-200 bg-emerald-400 text-slate-950 shadow-lg shadow-emerald-500/40"
+                      ? "scale-110 border-emerald-200 bg-emerald-400 text-slate-950 shadow-lg shadow-emerald-400/45"
                       : "border-emerald-400/60 bg-slate-950 text-emerald-300 hover:border-emerald-300"
                   }`}
                 >
@@ -89,11 +89,11 @@ export function EngineeringRoadmapTimeline() {
 
                 <div
                   onClick={() => setActiveStep(stage.step)}
-                  className={`ml-16 cursor-pointer rounded-2xl border p-6 transition md:ml-0 md:col-span-5 ${
+                  className={`ml-16 cursor-pointer rounded-2xl border p-6 transition duration-300 hover:-translate-y-0.5 md:ml-0 md:col-span-5 ${
                     isRightOnDesktop ? "md:col-start-8" : "md:col-start-1"
                   } ${
                     isSelected
-                      ? "border-emerald-300/70 bg-slate-900/90 shadow-xl shadow-emerald-950/30"
+                      ? "border-emerald-300/75 bg-slate-900/90 shadow-xl shadow-emerald-950/35"
                       : "border-slate-800 bg-slate-950/90 hover:border-emerald-400/50"
                   }`}
                 >

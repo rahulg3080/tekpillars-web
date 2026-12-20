@@ -71,9 +71,9 @@ export default function HomePage() {
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link
                 href="/contact"
-                className="rounded-lg bg-sky-500 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+                className="rounded-lg bg-emerald-400 px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
               >
-                Start a Project
+                Book Free Consultation
               </Link>
               <Link
                 href="#client-work"
@@ -86,7 +86,7 @@ export default function HomePage() {
 
           {/* Unique Hero Architecture Visual */}
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-2xl shadow-sky-950/30">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-2xl shadow-emerald-950/35">
               <Image
                 src="/images/hero/banner-ai-cloud-commerce.png"
                 alt="TekPillars Services white-and-blue architecture banner highlighting AI/ML Solutions, Cloud Architecture, and Web & Mobile Apps"

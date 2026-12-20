@@ -2,9 +2,9 @@
 
 :root {
   color-scheme: dark;
-  --tp-accent: #34d399;
-  --tp-accent-strong: #10b981;
-  --tp-accent-soft: #a7f3d0;
+  --tp-emerald: #10b981;
+  --tp-emerald-light: #34d399;
+  --tp-mint: #a7f3d0;
 }
 
 @keyframes floatSlow {
@@ -12,23 +12,34 @@
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-6px);
+    transform: translateY(-7px);
   }
 }
 
 @keyframes pulseGlow {
   0%, 100% {
-    opacity: 0.5;
+    opacity: 0.45;
+    transform: translate(-50%, 0) scale(1);
   }
   50% {
-    opacity: 1;
+    opacity: 0.95;
+    transform: translate(-50%, 0) scale(1.06);
+  }
+}
+
+@keyframes meshDrift {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    background-position: 56px 56px;
   }
 }
 
 @keyframes pageEnter {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
@@ -36,22 +47,56 @@
   }
 }
 
+@keyframes beamFlow {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 0% 200%;
+  }
+}
+
+.bg-animated-mesh {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(16, 185, 129, 0.14), transparent 36%),
+    radial-gradient(circle at 84% 24%, rgba(52, 211, 153, 0.11), transparent 38%),
+    linear-gradient(to right, rgba(52, 211, 153, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 211, 153, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+  animation: meshDrift 18s linear infinite;
+}
+
 .animate-float-slow {
-  animation: floatSlow 5.5s ease-in-out infinite;
+  animation: floatSlow 5.2s ease-in-out infinite;
 }
 
 .animate-pulse-glow {
-  animation: pulseGlow 3.2s ease-in-out infinite;
+  animation: pulseGlow 4s ease-in-out infinite;
 }
 
 .animate-page-enter {
-  animation: pageEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: pageEnter 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.spine-beam {
+  background: linear-gradient(
+    180deg,
+    rgba(52, 211, 153, 0.15) 0%,
+    rgba(52, 211, 153, 0.95) 35%,
+    rgba(167, 243, 208, 1) 50%,
+    rgba(16, 185, 129, 0.85) 75%,
+    rgba(16, 185, 129, 0.15) 100%
+  );
+  background-size: 100% 200%;
+  animation: beamFlow 4.5s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .bg-animated-mesh,
   .animate-float-slow,
   .animate-pulse-glow,
-  .animate-page-enter {
+  .animate-page-enter,
+  .spine-beam {
     animation: none;
   }
 }

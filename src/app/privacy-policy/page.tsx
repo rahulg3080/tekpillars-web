@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <article className="mx-auto max-w-4xl px-6 py-20 text-slate-300">
-      <p className="text-xs font-semibold uppercase tracking-widest text-sky-400">
+      <p className="text-xs font-semibold uppercase tracking-widest text-emerald-400">
         Legal &amp; Data Protection
       </p>
       <h1 className="mt-3 text-4xl font-bold text-white">Privacy Policy</h1>
@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
             Website inquiries are transmitted securely via TLS encryption to our internal engineering
             and support mailboxes. You may request access to, correction of, or deletion of your
             contact records at any time by emailing{" "}
-            <a href={`mailto:${SITE_CONFIG.email}`} className="text-sky-400 hover:underline">
+            <a href={`mailto:${SITE_CONFIG.email}`} className="text-emerald-400 hover:underline">
               {SITE_CONFIG.email}
             </a>
             .

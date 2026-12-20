@@ -60,7 +60,7 @@ export function RevealOnScroll({
           observer.disconnect();
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.1, rootMargin: "0px 0px -30px 0px" }
     );
 
     observer.observe(el);
@@ -72,7 +72,7 @@ export function RevealOnScroll({
       ref={ref}
       style={{ transitionDelay: `${delayMs}ms` }}
       className={`transform transition-all duration-700 ease-out ${
-        visible ? "translate-y-0 opacity-100" : "translate-y-7 opacity-0"
+        visible ? "translate-y-0 scale-100 opacity-100" : "translate-y-7 scale-[0.985] opacity-0"
       } ${className}`}
     >
       {children}
@@ -81,14 +81,18 @@ export function RevealOnScroll({
 }
 
 export function AnimatedPageShell({ children }: { children: ReactNode }) {
-  return <div className="animate-page-enter">{children}</div>;
+  return (
+    <div className="bg-animated-mesh min-h-[70vh] animate-page-enter">
+      {children}
+    </div>
+  );
 }
 
 export function BackToTopButton() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setShow(window.scrollY > 480);
+    const onScroll = () => setShow(window.scrollY > 420);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -101,7 +105,7 @@ export function BackToTopButton() {
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       aria-label="Back to top"
-      className="fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-300/60 bg-emerald-400 text-lg font-bold text-slate-950 shadow-xl shadow-emerald-950/60 transition hover:-translate-y-0.5 hover:bg-emerald-300"
+      className="fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-200/70 bg-emerald-400 text-lg font-bold text-slate-950 shadow-xl shadow-emerald-950/60 transition hover:-translate-y-1 hover:bg-emerald-300"
     >
       ↑
     </button>

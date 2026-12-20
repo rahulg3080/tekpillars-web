@@ -132,7 +132,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               href="/contact"
               className="rounded-lg bg-emerald-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
             >
-              Start a Project
+              Book Free Consultation
             </Link>
           </div>
         </header>

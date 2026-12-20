@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { B2B_SOLUTIONS, SITE_CONFIG } from "@/data/catalog";
@@ -85,6 +86,17 @@ export default async function SolutionDetailPage({
         <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-300">
           {solution.overview}
         </p>
+
+        <div className="mt-8 overflow-hidden rounded-2xl border border-slate-800 bg-slate-950">
+          <Image
+            src={solution.image}
+            alt={solution.imageAlt}
+            width={960}
+            height={540}
+            priority
+            className="h-auto w-full object-cover"
+          />
+        </div>
 
         <div className="mt-8">
           <Link

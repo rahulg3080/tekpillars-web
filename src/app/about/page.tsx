@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ABOUT_CONTENT, ENGAGEMENT_MODELS, PROOF_METRICS, SITE_CONFIG } from "@/data/catalog";
+import { RevealOnScroll } from "@/components/interactive/MotionPrimitives";
 
 export const metadata: Metadata = {
   title: "About Us — Mission, Vision & Leadership",
@@ -89,7 +90,7 @@ export default function AboutPage() {
       </div>
 
       {/* Mission & Vision */}
-      <section className="mt-14 grid gap-6 md:grid-cols-2">
+      <RevealOnScroll><section className="mt-14 grid gap-6 md:grid-cols-2">
         <div className="rounded-2xl border border-emerald-400/30 bg-emerald-950/20 p-8">
           <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
             Our Mission
@@ -106,6 +107,8 @@ export default function AboutPage() {
           <p className="mt-3 text-sm leading-relaxed text-slate-300">{ABOUT_CONTENT.vision}</p>
         </div>
       </section>
+
+      </RevealOnScroll>
 
       {/* Metrics Strip */}
       <div className="mt-12 grid gap-4 rounded-2xl border border-slate-800 bg-slate-900/50 p-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -211,7 +214,7 @@ export default function AboutPage() {
               key={model.title}
               className="rounded-xl border border-slate-800 bg-slate-900/40 p-6"
             >
-              <span className="inline-block rounded-full bg-sky-500/10 px-3 py-1 text-xs font-semibold text-emerald-400">
+              <span className="inline-block rounded-full bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-400">
                 {model.duration}
               </span>
               <h3 className="mt-4 text-lg font-semibold text-white">{model.title}</h3>
@@ -261,7 +264,7 @@ export default function AboutPage() {
             href="/contact"
             className="rounded-lg bg-emerald-400 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
           >
-            Start a Project
+            Book Free Consultation
           </Link>
         </div>
       </div>
