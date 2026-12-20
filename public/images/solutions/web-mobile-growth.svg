@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="20" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="510" cy="270" r="130" fill="#10B981" opacity="0.12"/>
+  <text x="32" y="44" fill="#34D399" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PRACTICE 03 // FULL-STACK WEB, MOBILE &amp; D2C GROWTH</text>
+
+  <!-- Browser Frame -->
+  <rect x="32" y="72" width="380" height="252" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="32" y="72" width="380" height="32" rx="14" fill="#1E293B"/>
+  <circle cx="52" cy="88" r="4.5" fill="#F43F5E"/>
+  <circle cx="68" cy="88" r="4.5" fill="#F59E0B"/>
+  <circle cx="84" cy="88" r="4.5" fill="#10B981"/>
+  <text x="110" y="92" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Next.js Edge Storefront • Core Web Vitals 99/100</text>
+
+  <rect x="52" y="122" width="180" height="18" rx="6" fill="#38BDF8" fill-opacity="0.25"/>
+  <rect x="52" y="150" width="320" height="12" rx="6" fill="#334155"/>
+  <rect x="52" y="170" width="260" height="12" rx="6" fill="#1E293B"/>
+
+  <rect x="52" y="204" width="104" height="96" rx="10" fill="#020617" stroke="#0284C7"/>
+  <text x="64" y="236" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="18" font-weight="800">&lt;0.8s</text>
+  <text x="64" y="256" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">LCP Load</text>
+
+  <rect x="170" y="204" width="104" height="96" rx="10" fill="#020617" stroke="#059669"/>
+  <text x="182" y="236" fill="#34D399" font-family="system-ui, sans-serif" font-size="18" font-weight="800">JSON-LD</text>
+  <text x="182" y="256" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">Rich SEO</text>
+
+  <rect x="288" y="204" width="104" height="96" rx="10" fill="#020617" stroke="#334155"/>
+  <text x="300" y="236" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="800">+CRO</text>
+  <text x="300" y="256" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">Checkout</text>
+
+  <!-- Mobile App Companion Frame -->
+  <rect x="440" y="72" width="168" height="252" rx="22" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="496" y="84" width="56" height="6" rx="3" fill="#334155"/>
+  <text x="462" y="124" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">FLUTTER / iOS</text>
+  <text x="462" y="146" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Mobile App</text>
+  <rect x="462" y="166" width="124" height="56" rx="10" fill="#020617" stroke="#1E293B"/>
+  <text x="474" y="191" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Live Geo-Dispatch</text>
+  <text x="474" y="208" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="10">Push &amp; Payments</text>
+  <rect x="462" y="236" width="124" height="64" rx="10" fill="#10B981" fill-opacity="0.14" stroke="#059669"/>
+  <text x="474" y="264" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Unified API</text>
+  <text x="474" y="282" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="10">Web + Mobile Sync</text>
+</svg>
