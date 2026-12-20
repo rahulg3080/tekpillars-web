@@ -10,6 +10,7 @@ import {
   TESTIMONIALS,
 } from "@/data/catalog";
 import { DualTrackInquiryForm } from "@/components/interactive/DualTrackInquiryForm";
+import { PlexusGeodesicSphere } from "@/components/interactive/PlexusGeodesicSphere";
 
 const homeStructuredData = {
   "@context": "https://schema.org",
@@ -86,7 +87,8 @@ export default function HomePage() {
 
           {/* Unique Hero Architecture Visual */}
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-2xl shadow-emerald-950/35">
+            <div className="relative overflow-hidden rounded-2xl border border-emerald-300/40 bg-white/95 p-2 shadow-2xl shadow-emerald-950/40">
+              <PlexusGeodesicSphere variant="hero" className="absolute inset-0 z-10 h-full w-full opacity-55 mix-blend-multiply" />
               <Image
                 src="/images/hero/banner-ai-cloud-commerce.png"
                 alt="TekPillars Services white-and-blue architecture banner highlighting AI/ML Solutions, Cloud Architecture, and Web & Mobile Apps"

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { PlexusGeodesicSphere } from "./PlexusGeodesicSphere";
 
 export function ScrollProgressRibbon() {
   const [progress, setProgress] = useState(0);
@@ -82,8 +83,11 @@ export function RevealOnScroll({
 
 export function AnimatedPageShell({ children }: { children: ReactNode }) {
   return (
-    <div className="bg-animated-mesh min-h-[70vh] animate-page-enter">
-      {children}
+    <div className="plexus-sphere-backdrop relative min-h-[70vh] overflow-x-clip animate-page-enter">
+      <div className="pointer-events-none fixed inset-0 z-0 opacity-45">
+        <PlexusGeodesicSphere variant="background" className="h-full w-full" />
+      </div>
+      <div className="relative z-10">{children}</div>
     </div>
   );
 }
