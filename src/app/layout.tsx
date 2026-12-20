@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SITE_CONFIG, isStagingEnvironment } from "@/data/catalog";
 import {
+  AnimatedPageShell,
   BackToTopButton,
   ScrollProgressRibbon,
 } from "@/components/interactive/MotionPrimitives";
@@ -129,14 +130,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
             <Link
               href="/contact"
-              className="rounded-lg bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+              className="rounded-lg bg-emerald-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
             >
               Start a Project
             </Link>
           </div>
         </header>
 
-        <main>{children}</main>
+        <main><AnimatedPageShell>{children}</AnimatedPageShell></main>
         <BackToTopButton />
 
         <footer className="border-t border-slate-800 bg-slate-950 py-14 text-sm text-slate-400">
@@ -171,7 +172,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <span className="text-slate-500">Enterprise &amp; B2B: </span>
                   <a
                     href={`mailto:${SITE_CONFIG.email}`}
-                    className="text-slate-200 transition hover:text-sky-400"
+                    className="text-slate-200 transition hover:text-emerald-300"
                   >
                     {SITE_CONFIG.email}
                   </a>
@@ -186,7 +187,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   </a>
                 </li>
                 <li>
-                  <Link href="/contact" className="text-sky-400 hover:underline">
+                  <Link href="/contact" className="text-emerald-400 hover:underline">
                     Schedule an Architecture Call →
                   </Link>
                 </li>
@@ -204,7 +205,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     href={SITE_CONFIG.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-slate-200 transition hover:text-sky-400"
+                    className="inline-flex items-center gap-1.5 text-slate-200 transition hover:text-emerald-300"
                   >
                     LinkedIn Company Page ↗
                   </a>

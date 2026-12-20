@@ -61,10 +61,9 @@ export function EngineeringRoadmapTimeline() {
 
   return (
     <div className="relative mt-12">
-      {/* Center / Left Glowing Spine */}
       <div
         aria-hidden="true"
-        className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-sky-400 via-emerald-400 to-sky-500/30 md:left-1/2 md:-translate-x-1/2"
+        className="absolute left-5 top-2 bottom-2 w-0.5 bg-gradient-to-b from-emerald-400 via-emerald-300 to-emerald-500/30 md:left-1/2 md:-translate-x-1/2"
       />
 
       <div className="space-y-8">
@@ -75,33 +74,31 @@ export function EngineeringRoadmapTimeline() {
           return (
             <RevealOnScroll key={stage.step} delayMs={idx * 70}>
               <div className="relative grid items-center gap-4 md:grid-cols-12">
-                {/* Step Node */}
                 <button
                   type="button"
                   onClick={() => setActiveStep(stage.step)}
                   aria-label={`Focus step ${stage.step}: ${stage.title}`}
                   className={`absolute left-0 z-10 flex h-11 w-11 items-center justify-center rounded-full border font-mono text-xs font-bold transition md:left-1/2 md:-translate-x-1/2 ${
                     isSelected
-                      ? "scale-110 border-emerald-300 bg-emerald-400 text-slate-950 shadow-lg shadow-emerald-500/40"
-                      : "border-sky-400/60 bg-slate-950 text-sky-300 hover:border-emerald-400"
+                      ? "scale-110 border-emerald-200 bg-emerald-400 text-slate-950 shadow-lg shadow-emerald-500/40"
+                      : "border-emerald-400/60 bg-slate-950 text-emerald-300 hover:border-emerald-300"
                   }`}
                 >
                   {stage.step}
                 </button>
 
-                {/* Card */}
                 <div
                   onClick={() => setActiveStep(stage.step)}
                   className={`ml-16 cursor-pointer rounded-2xl border p-6 transition md:ml-0 md:col-span-5 ${
                     isRightOnDesktop ? "md:col-start-8" : "md:col-start-1"
                   } ${
                     isSelected
-                      ? "border-emerald-400/70 bg-slate-900/90 shadow-xl shadow-emerald-950/30"
-                      : "border-slate-800 bg-slate-950/90 hover:border-sky-500/50"
+                      ? "border-emerald-300/70 bg-slate-900/90 shadow-xl shadow-emerald-950/30"
+                      : "border-slate-800 bg-slate-950/90 hover:border-emerald-400/50"
                   }`}
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-full bg-sky-500/15 px-3 py-0.5 font-mono text-[11px] font-semibold text-sky-300">
+                    <span className="rounded-full bg-emerald-400/15 px-3 py-0.5 font-mono text-[11px] font-semibold text-emerald-300">
                       {stage.window}
                     </span>
                     <span className="text-[11px] font-semibold text-emerald-400">

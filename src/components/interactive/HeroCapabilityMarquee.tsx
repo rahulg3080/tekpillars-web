@@ -45,8 +45,8 @@ export function HeroCapabilityMarquee() {
               onClick={() => setActiveId(item.id)}
               className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                 selected
-                  ? "border-emerald-400 bg-emerald-500/15 text-emerald-200 shadow-sm shadow-emerald-500/20"
-                  : "border-slate-700/90 bg-slate-900/70 text-slate-300 hover:border-sky-400/60 hover:text-white"
+                  ? "border-emerald-300 bg-emerald-400/20 text-emerald-200 shadow-sm shadow-emerald-500/20"
+                  : "border-slate-700/90 bg-slate-900/70 text-slate-300 hover:border-emerald-400/60 hover:text-white"
               }`}
             >
               {item.label}
@@ -55,9 +55,9 @@ export function HeroCapabilityMarquee() {
         })}
       </div>
 
-      <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-slate-900/50 px-4 py-2.5 text-xs">
+      <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/25 bg-slate-900/55 px-4 py-2.5 text-xs">
         <span className="text-slate-300">{active.detail}</span>
-        <span className="rounded-md bg-sky-500/15 px-2.5 py-0.5 font-semibold text-sky-300">
+        <span className="rounded-md bg-emerald-400/15 px-2.5 py-0.5 font-semibold text-emerald-300">
           {active.metric}
         </span>
       </div>

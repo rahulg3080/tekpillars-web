@@ -54,7 +54,7 @@ export default function ProductsHubPage() {
                   <span className="rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-400">
                     {product.segment}
                   </span>
-                  <span className="rounded-full bg-sky-500/10 px-2.5 py-0.5 text-xs font-medium text-sky-300">
+                  <span className="rounded-full bg-sky-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
                     {product.status}
                   </span>
                 </div>

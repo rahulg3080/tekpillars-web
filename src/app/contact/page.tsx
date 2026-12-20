@@ -21,7 +21,7 @@ export default async function ContactPage({
     <section className="mx-auto max-w-6xl px-6 py-20">
       <div className="grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="text-xs font-semibold uppercase tracking-widest text-sky-400">
+          <p className="text-xs font-semibold uppercase tracking-widest text-emerald-400">
             Start a Conversation
           </p>
           <h1 className="mt-3 text-3xl font-bold text-white sm:text-4xl">

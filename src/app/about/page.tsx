@@ -77,7 +77,7 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-7xl px-6 py-20">
       <div className="max-w-3xl">
-        <p className="text-xs font-semibold uppercase tracking-widest text-sky-400">
+        <p className="text-xs font-semibold uppercase tracking-widest text-emerald-400">
           About Us
         </p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-white sm:text-5xl">
@@ -90,8 +90,8 @@ export default function AboutPage() {
 
       {/* Mission & Vision */}
       <section className="mt-14 grid gap-6 md:grid-cols-2">
-        <div className="rounded-2xl border border-sky-500/30 bg-sky-950/20 p-8">
-          <span className="text-xs font-semibold uppercase tracking-wider text-sky-400">
+        <div className="rounded-2xl border border-emerald-400/30 bg-emerald-950/20 p-8">
+          <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
             Our Mission
           </span>
           <h2 className="mt-2 text-2xl font-bold text-white">Engineering That Drives Measurable ROI</h2>
@@ -112,7 +112,7 @@ export default function AboutPage() {
         {PROOF_METRICS.map((metric) => (
           <div key={metric.label}>
             <p className="text-3xl font-bold text-white">{metric.value}</p>
-            <p className="mt-1 text-sm font-semibold text-sky-400">{metric.label}</p>
+            <p className="mt-1 text-sm font-semibold text-emerald-400">{metric.label}</p>
             <p className="mt-1 text-xs text-slate-400">{metric.detail}</p>
           </div>
         ))}
@@ -132,7 +132,7 @@ export default function AboutPage() {
       {/* Founders' Collective Experience & Certifications */}
       <section className="mt-20 grid gap-8 lg:grid-cols-12">
         <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-8 lg:col-span-6">
-          <span className="text-xs font-semibold uppercase tracking-wider text-sky-400">
+          <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
             Founders &amp; Leadership
           </span>
           {ABOUT_CONTENT.founders.map((founder) => (
@@ -159,7 +159,7 @@ export default function AboutPage() {
               href={SITE_CONFIG.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-4 py-2 text-xs font-semibold text-white transition hover:border-sky-400"
+              className="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-4 py-2 text-xs font-semibold text-white transition hover:border-emerald-400"
             >
               Connect on LinkedIn ↗
             </a>
@@ -177,7 +177,7 @@ export default function AboutPage() {
             {CERTIFICATIONS.map((cert) => (
               <li key={cert.title} className="border-b border-slate-800/80 pb-3 last:border-b-0">
                 <p className="text-sm font-semibold text-white">{cert.title}</p>
-                <p className="text-xs text-sky-400">{cert.issuer}</p>
+                <p className="text-xs text-emerald-400">{cert.issuer}</p>
                 <p className="mt-1 text-xs text-slate-400">{cert.focus}</p>
               </li>
             ))}
@@ -194,7 +194,7 @@ export default function AboutPage() {
               key={item.number}
               className="rounded-xl border border-slate-800 bg-slate-950 p-6"
             >
-              <span className="font-mono text-xs font-semibold text-sky-400">{item.number}</span>
+              <span className="font-mono text-xs font-semibold text-emerald-400">{item.number}</span>
               <h3 className="mt-2 text-lg font-semibold text-white">{item.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-400">{item.description}</p>
             </div>
@@ -211,7 +211,7 @@ export default function AboutPage() {
               key={model.title}
               className="rounded-xl border border-slate-800 bg-slate-900/40 p-6"
             >
-              <span className="inline-block rounded-full bg-sky-500/10 px-3 py-1 text-xs font-semibold text-sky-400">
+              <span className="inline-block rounded-full bg-sky-500/10 px-3 py-1 text-xs font-semibold text-emerald-400">
                 {model.duration}
               </span>
               <h3 className="mt-4 text-lg font-semibold text-white">{model.title}</h3>
@@ -230,7 +230,7 @@ export default function AboutPage() {
               key={group.category}
               className="rounded-xl border border-slate-800 bg-slate-900/40 p-6"
             >
-              <h3 className="text-sm font-semibold uppercase tracking-wider text-sky-400">
+              <h3 className="text-sm font-semibold uppercase tracking-wider text-emerald-400">
                 {group.category}
               </h3>
               <ul className="mt-4 space-y-2 text-sm text-slate-300">
@@ -259,7 +259,7 @@ export default function AboutPage() {
           </Link>
           <Link
             href="/contact"
-            className="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+            className="rounded-lg bg-emerald-400 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300"
           >
             Start a Project
           </Link>

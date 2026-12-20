@@ -22,7 +22,7 @@ export function ScrollProgressRibbon() {
       className="pointer-events-none fixed left-0 top-0 z-50 h-[3px] w-full bg-slate-900/40"
     >
       <div
-        className="h-full bg-gradient-to-r from-sky-400 via-cyan-300 to-emerald-400 transition-[width] duration-150 ease-out"
+        className="h-full bg-gradient-to-r from-emerald-500 via-emerald-300 to-lime-300 transition-[width] duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>
@@ -80,6 +80,10 @@ export function RevealOnScroll({
   );
 }
 
+export function AnimatedPageShell({ children }: { children: ReactNode }) {
+  return <div className="animate-page-enter">{children}</div>;
+}
+
 export function BackToTopButton() {
   const [show, setShow] = useState(false);
 
@@ -97,7 +101,7 @@ export function BackToTopButton() {
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       aria-label="Back to top"
-      className="fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400/50 bg-emerald-500 text-lg font-bold text-slate-950 shadow-xl shadow-emerald-950/60 transition hover:-translate-y-0.5 hover:bg-emerald-400"
+      className="fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-300/60 bg-emerald-400 text-lg font-bold text-slate-950 shadow-xl shadow-emerald-950/60 transition hover:-translate-y-0.5 hover:bg-emerald-300"
     >
       ↑
     </button>

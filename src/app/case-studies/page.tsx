@@ -51,7 +51,7 @@ export default function CaseStudiesPage() {
             <div className="mt-6 border-t border-slate-800 pt-5">
               <Link
                 href={`/case-studies/${cs.slug}`}
-                className="inline-block text-sm font-semibold text-sky-400 hover:underline"
+                className="inline-block text-sm font-semibold text-emerald-400 hover:underline"
               >
                 Read Full Case Study →
               </Link>

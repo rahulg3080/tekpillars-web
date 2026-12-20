@@ -2,6 +2,9 @@
 
 :root {
   color-scheme: dark;
+  --tp-accent: #34d399;
+  --tp-accent-strong: #10b981;
+  --tp-accent-soft: #a7f3d0;
 }
 
 @keyframes floatSlow {
@@ -15,10 +18,21 @@
 
 @keyframes pulseGlow {
   0%, 100% {
-    opacity: 0.55;
+    opacity: 0.5;
   }
   50% {
     opacity: 1;
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
@@ -30,9 +44,14 @@
   animation: pulseGlow 3.2s ease-in-out infinite;
 }
 
+.animate-page-enter {
+  animation: pageEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-float-slow,
-  .animate-pulse-glow {
+  .animate-pulse-glow,
+  .animate-page-enter {
     animation: none;
   }
 }
