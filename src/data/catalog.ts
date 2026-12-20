@@ -21,14 +21,19 @@ export const ABOUT_CONTENT = {
   vision:
     "To be the trusted engineering partner of choice for organizations seeking senior, architect-led software delivery that bridges enterprise governance with modern product velocity.",
   collectiveExperienceSummary:
-    "Backed by 18+ years of collective leadership across enterprise solution architecture, cloud-native modernization, high-concurrency marketplaces, and telecom/FinTech systems, TekPillars pairs principal-level system design with agile execution from our Noida delivery hub.",
+    "Backed by 50+ years of collective leadership (3 founders' experience collaborating) across enterprise solution architecture, cloud-native modernization, high-concurrency marketplaces, and telecom/FinTech systems, TekPillars pairs principal-level system design with agile execution from our Noida delivery hub.",
   founders: [
     {
-      name: "Rahul Gupta",
-      role: "Founder & Principal Solution Architect",
-      experience: "18+ Years Experience",
+      name: "Tech team - Cloud & AI/ML Expert and Software Architects",
+      role: "Founders & Principal Architects",
+      experience: "50+ Years (3 founders' experience collaborate)",
       bio: "Leads enterprise solution architecture, cloud migrations (AWS, Azure, GCP), and end-to-end delivery of distributed SaaS, AI/RAG, and high-volume transactional systems across global enterprise and Indian D2C markets.",
-      focus: ["Enterprise Architecture", "Cloud & FinOps", "AI & RAG Systems", "Delivery Governance"],
+      focus: [
+        "Enterprise Architecture",
+        "Cloud & FinOps",
+        "AI & RAG Systems",
+        "Delivery Governance",
+      ],
     },
   ],
 };
@@ -112,9 +117,9 @@ export const PROOF_METRICS: ProofMetric[] = [
     detail: "Production systems across web, mobile, cloud, and telephony",
   },
   {
-    value: "18+",
+    value: "50+",
     label: "Years Leadership Experience",
-    detail: "Enterprise solution architecture, cloud governance & delivery",
+    detail: "3 founders' experience collaborating across architecture & delivery",
   },
   {
     value: "4 Core",
@@ -274,7 +279,8 @@ export const B2B_SOLUTIONS: SolutionItem[] = [
     title: "AI & Intelligent Systems",
     tagline: "Production RAG pipelines, computer vision, and domain-tuned LLM workflows.",
     image: "/images/solutions/ai-ml-engineering.svg",
-    imageAlt: "Enterprise RAG retrieval pipeline with vector embeddings, RBAC guardrails, and audited citations",
+    imageAlt:
+      "Enterprise RAG retrieval pipeline with vector embeddings, RBAC guardrails, and audited citations",
     overview:
       "Move beyond isolated AI prototypes into audited, production-grade intelligent workflows integrated directly with your enterprise data, ERP systems, and customer operations.",
     keywordsSummary:
@@ -296,7 +302,8 @@ export const B2B_SOLUTIONS: SolutionItem[] = [
     title: "Cloud & Enterprise Modernization",
     tagline: "High-throughput web platforms, API gateways, and cloud-native migrations.",
     image: "/images/solutions/cloud-enterprise-architecture.svg",
-    imageAlt: "Three-tier cloud-native microservices architecture with API gateway, Kubernetes, and Kafka",
+    imageAlt:
+      "Three-tier cloud-native microservices architecture with API gateway, Kubernetes, and Kafka",
     overview:
       "Re-architect monolithic applications, automate CI/CD and SBOM security compliance, and right-size AWS or Azure infrastructure for predictable scale and lower cloud spend.",
     keywordsSummary:
@@ -316,9 +323,11 @@ export const B2B_SOLUTIONS: SolutionItem[] = [
   {
     slug: "web-mobile-growth",
     title: "Full-Stack Product & Digital Growth",
-    tagline: "End-to-end web/mobile engineering paired with technical SEO and conversion systems.",
+    tagline:
+      "End-to-end web/mobile engineering paired with technical SEO and conversion systems.",
     image: "/images/solutions/web-mobile-growth.svg",
-    imageAlt: "Next.js edge web storefront and Flutter mobile app architecture with Core Web Vitals optimization",
+    imageAlt:
+      "Next.js edge web storefront and Flutter mobile app architecture with Core Web Vitals optimization",
     overview:
       "Build fast, accessible Next.js web applications, cross-platform mobile apps, and high-converting D2C storefronts backed by structured technical SEO and analytics.",
     keywordsSummary:
@@ -347,7 +356,8 @@ export const B2C_PRODUCTS: ProductItem[] = [
     logoBg: "light",
     segment: "FinTech SaaS",
     tagline: "FinTech & Financial Documentation SaaS Platform",
-    outcomeMetric: "Automates CMA data & bank-ready loan reports, cutting report prep from days to hours.",
+    outcomeMetric:
+      "Automates CMA data & bank-ready loan reports, cutting report prep from days to hours.",
     summary:
       "Web-based FinTech SaaS platform automating Credit Monitoring Arrangement (CMA) data, multi-year financial projections, and bank-ready loan project reports for MSMEs and financial consultants.",
     status: "Delivered",
@@ -381,11 +391,16 @@ export const B2C_PRODUCTS: ProductItem[] = [
     logoBg: "light",
     segment: "B2C Marketplace",
     tagline: "On-Demand Home-Services & Beauty Marketplace App",
-    outcomeMetric: "Supports thousands of daily home-service bookings with real-time geo-dispatch and slot matching.",
+    outcomeMetric:
+      "Supports thousands of daily home-service bookings with real-time geo-dispatch and slot matching.",
     summary:
       "High-concurrency B2C on-demand home-services marketplace enabling customers to discover, schedule, and track at-home salon, wellness, and personal-care professionals.",
     status: "Delivered",
-    targetUsers: ["Home-Service Consumers", "Service Professionals & Beauticians", "City Operations Teams"],
+    targetUsers: [
+      "Home-Service Consumers",
+      "Service Professionals & Beauticians",
+      "City Operations Teams",
+    ],
     highlights: [
       {
         title: "Real-Time Slot & Geo-Dispatch",
@@ -414,11 +429,16 @@ export const B2C_PRODUCTS: ProductItem[] = [
     logoBg: "slate",
     segment: "Enterprise Telecom",
     tagline: "Contact Center, Dialer & Telephony Software & Hardware Solutions",
-    outcomeMetric: "Powers multi-seat enterprise call floors with predictive dialing, voice logging & SIP/PRI integration.",
+    outcomeMetric:
+      "Powers multi-seat enterprise call floors with predictive dialing, voice logging & SIP/PRI integration.",
     summary:
       "Enterprise contact center suite combining predictive/auto dialers, compliance call recording, and integrated telecom/telephony software and hardware infrastructure.",
     status: "Delivered",
-    targetUsers: ["BPO & Contact Centers", "Enterprise Sales & Support Floors", "Telecom Ops Teams"],
+    targetUsers: [
+      "BPO & Contact Centers",
+      "Enterprise Sales & Support Floors",
+      "Telecom Ops Teams",
+    ],
     highlights: [
       {
         title: "Predictive & Auto-Dialer Engine",
@@ -447,7 +467,8 @@ export const B2C_PRODUCTS: ProductItem[] = [
     logoBg: "light",
     segment: "D2C E-Commerce",
     tagline: "Direct-to-Consumer (D2C) Wellness & Lifestyle E-Commerce Storefront",
-    outcomeMetric: "Mobile-first Shopify & Next.js storefront with technical SEO, cutting mobile load times by 40%+.",
+    outcomeMetric:
+      "Mobile-first Shopify & Next.js storefront with technical SEO, cutting mobile load times by 40%+.",
     summary:
       "Conversion-focused D2C e-commerce storefront engineered for fast mobile shopping, technical SEO visibility, and seamless marketplace and checkout operations.",
     status: "Delivered",
