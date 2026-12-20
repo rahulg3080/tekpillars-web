@@ -21,12 +21,12 @@ export const ABOUT_CONTENT = {
   vision:
     "To be the trusted engineering partner of choice for organizations seeking senior, architect-led software delivery that bridges enterprise governance with modern product velocity.",
   collectiveExperienceSummary:
-    "Backed by 50+ years of collective leadership (3 founders' experience collaborating) across enterprise solution architecture, cloud-native modernization, high-concurrency marketplaces, and telecom/FinTech systems, TekPillars pairs principal-level system design with agile execution from our Noida delivery hub.",
+    "Backed by 18+ years of collective leadership across enterprise solution architecture, cloud-native modernization, high-concurrency marketplaces, and telecom/FinTech systems, TekPillars pairs principal-level system design with agile execution from our Noida delivery hub.",
   founders: [
     {
-      name: "Tech team - Cloud & AI/ML Expert and Software Architects",
+      name: "Rahul Gupta",
       role: "Founder & Principal Solution Architect",
-      experience: "50+ Years (3 founders' experience collaborate)",
+      experience: "18+ Years Experience",
       bio: "Leads enterprise solution architecture, cloud migrations (AWS, Azure, GCP), and end-to-end delivery of distributed SaaS, AI/RAG, and high-volume transactional systems across global enterprise and Indian D2C markets.",
       focus: ["Enterprise Architecture", "Cloud & FinOps", "AI & RAG Systems", "Delivery Governance"],
     },
@@ -112,9 +112,9 @@ export const PROOF_METRICS: ProofMetric[] = [
     detail: "Production systems across web, mobile, cloud, and telephony",
   },
   {
-    value: "50+",
+    value: "18+",
     label: "Years Leadership Experience",
-    detail: "3 founders' experience collaborating across architecture & delivery",
+    detail: "Enterprise solution architecture, cloud governance & delivery",
   },
   {
     value: "4 Core",

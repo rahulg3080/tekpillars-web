@@ -6,7 +6,8 @@ import { ABOUT_CONTENT, ENGAGEMENT_MODELS, PROOF_METRICS, SITE_CONFIG } from "@/
 export const metadata: Metadata = {
   title: "About Us — Mission, Vision & Leadership",
   description:
-    "Discover TekPillars Services' mission, vision, and 18+ years of collective leadership experience delivering AI, cloud, and commerce platforms from Noida.",};
+    "Discover TekPillars Services' mission, vision, and 18+ years of collective leadership experience delivering AI, cloud, and commerce platforms from Noida.",
+};
 
 const CERTIFICATIONS = [
   {
@@ -77,7 +78,8 @@ export default function AboutPage() {
     <div className="mx-auto max-w-7xl px-6 py-20">
       <div className="max-w-3xl">
         <p className="text-xs font-semibold uppercase tracking-widest text-sky-400">
-          About Us        </p>
+          About Us
+        </p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-white sm:text-5xl">
           Architect-Led Software Engineering in Noida, Delivering Worldwide.
         </h1>
@@ -104,6 +106,7 @@ export default function AboutPage() {
           <p className="mt-3 text-sm leading-relaxed text-slate-300">{ABOUT_CONTENT.vision}</p>
         </div>
       </section>
+
       {/* Metrics Strip */}
       <div className="mt-12 grid gap-4 rounded-2xl border border-slate-800 bg-slate-900/50 p-6 sm:grid-cols-2 lg:grid-cols-4">
         {PROOF_METRICS.map((metric) => (
@@ -150,7 +153,8 @@ export default function AboutPage() {
                 ))}
               </div>
             </div>
-          ))}          <div className="mt-6">
+          ))}
+          <div className="mt-6">
             <a
               href={SITE_CONFIG.linkedinUrl}
               target="_blank"
@@ -243,14 +247,16 @@ export default function AboutPage() {
         <div>
           <h3 className="text-xl font-bold text-white">Ready to collaborate with TekPillars?</h3>
           <p className="mt-1 text-sm text-slate-300">
-            Explore our case studies, review our engineering solutions, or start a project.          </p>
+            Explore our case studies, review our engineering solutions, or start a project.
+          </p>
         </div>
         <div className="mt-4 flex flex-wrap gap-3 sm:mt-0">
           <Link
             href="/case-studies"
             className="rounded-lg border border-slate-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:border-slate-500"
           >
-            View Case Studies          </Link>
+            View Case Studies
+          </Link>
           <Link
             href="/contact"
             className="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"

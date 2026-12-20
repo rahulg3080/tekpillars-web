@@ -3,6 +3,10 @@ import { Inter } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { SITE_CONFIG, isStagingEnvironment } from "@/data/catalog";
+import {
+  BackToTopButton,
+  ScrollProgressRibbon,
+} from "@/components/interactive/MotionPrimitives";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -72,6 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`${inter.className} bg-slate-950 text-slate-100 antialiased`}>
+        <ScrollProgressRibbon />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -115,7 +120,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 Case Studies
               </Link>
               <Link href="/about" className="transition hover:text-white">
-                About Us              </Link>
+                About Us
+              </Link>
               <Link href="/#faq" className="transition hover:text-white">
                 FAQ
               </Link>
@@ -131,6 +137,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </header>
 
         <main>{children}</main>
+        <BackToTopButton />
 
         <footer className="border-t border-slate-800 bg-slate-950 py-14 text-sm text-slate-400">
           <div className="mx-auto grid max-w-7xl gap-10 px-6 md:grid-cols-12">
