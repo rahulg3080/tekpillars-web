@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://tekpillars.com",
   email: "solutions@tekpillars.in",
   supportEmail: "support@tekpillars.in",
-  location: "Sector 62, Noida, Uttar Pradesh 201309, India",
+  location: "Sector TZ-4, Noida, Uttar Pradesh 201309, India",
   linkedinUrl: "https://www.linkedin.com/company/tekpillars-services",
   githubUrl: "https://github.com/rahulg3080",
 };
