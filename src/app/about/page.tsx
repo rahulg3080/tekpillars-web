@@ -7,7 +7,7 @@ import { RevealOnScroll } from "@/components/interactive/MotionPrimitives";
 export const metadata: Metadata = {
   title: "About Us — Mission, Vision & Leadership",
   description:
-    "Discover TekPillars Services' mission, vision, and 18+ years of collective leadership experience delivering AI, cloud, and commerce platforms from Noida.",
+    "Discover TekPillars Services' mission, vision, and 50+ years of collective leadership experience delivering AI, cloud, and commerce platforms from Noida.",
 };
 
 const CERTIFICATIONS = [
@@ -30,25 +30,21 @@ const CERTIFICATIONS = [
 
 const PRINCIPLES = [
   {
-    number: "01",
     title: "Architecture Before Code",
     description:
       "Every engagement starts with clear domain boundaries, data contracts, and scalability targets so systems remain maintainable years after launch.",
   },
   {
-    number: "02",
     title: "Production Rigor & SBOM Security",
     description:
       "We pair AI acceleration with automated testing, dependency/SBOM auditing, and observability—ensuring enterprise and consumer apps run reliably under real load.",
   },
   {
-    number: "03",
     title: "Outcome-First Product Engineering",
     description:
       "Delivering FinTech SaaS, on-demand marketplaces, telecom systems, and D2C storefronts keeps our focus on conversion, speed, and operational ROI.",
   },
   {
-    number: "04",
     title: "Transparent, Milestone-Led Delivery",
     description:
       "Direct collaboration with senior architects, weekly working demos, and clean documentation—no black-box handoffs.",
@@ -90,24 +86,24 @@ export default function AboutPage() {
       </div>
 
       {/* Mission & Vision */}
-      <RevealOnScroll><section className="mt-14 grid gap-6 md:grid-cols-2">
-        <div className="rounded-2xl border border-emerald-400/30 bg-emerald-950/20 p-8">
-          <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
-            Our Mission
-          </span>
-          <h2 className="mt-2 text-2xl font-bold text-white">Engineering That Drives Measurable ROI</h2>
-          <p className="mt-3 text-sm leading-relaxed text-slate-300">{ABOUT_CONTENT.mission}</p>
-        </div>
+      <RevealOnScroll>
+        <section className="mt-14 grid gap-6 md:grid-cols-2">
+          <div className="rounded-2xl border border-emerald-400/30 bg-emerald-950/20 p-8">
+            <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+              Our Mission
+            </span>
+            <h2 className="mt-2 text-2xl font-bold text-white">Engineering That Drives Measurable ROI</h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-300">{ABOUT_CONTENT.mission}</p>
+          </div>
 
-        <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-8">
-          <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
-            Our Vision
-          </span>
-          <h2 className="mt-2 text-2xl font-bold text-white">Trusted Partner for High-Scale Systems</h2>
-          <p className="mt-3 text-sm leading-relaxed text-slate-300">{ABOUT_CONTENT.vision}</p>
-        </div>
-      </section>
-
+          <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-8">
+            <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+              Our Vision
+            </span>
+            <h2 className="mt-2 text-2xl font-bold text-white">Trusted Partner for High-Scale Systems</h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-300">{ABOUT_CONTENT.vision}</p>
+          </div>
+        </section>
       </RevealOnScroll>
 
       {/* Metrics Strip */}
@@ -194,11 +190,10 @@ export default function AboutPage() {
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {PRINCIPLES.map((item) => (
             <div
-              key={item.number}
+              key={item.title}
               className="rounded-xl border border-slate-800 bg-slate-950 p-6"
             >
-              <span className="font-mono text-xs font-semibold text-emerald-400">{item.number}</span>
-              <h3 className="mt-2 text-lg font-semibold text-white">{item.title}</h3>
+              <h3 className="text-lg font-semibold text-white">{item.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-400">{item.description}</p>
             </div>
           ))}
@@ -250,7 +245,7 @@ export default function AboutPage() {
         <div>
           <h3 className="text-xl font-bold text-white">Ready to collaborate with TekPillars?</h3>
           <p className="mt-1 text-sm text-slate-300">
-            Explore our case studies, review our engineering solutions, or start a project.
+            Explore our case studies, review our engineering solutions, or book a free consultation.
           </p>
         </div>
         <div className="mt-4 flex flex-wrap gap-3 sm:mt-0">
