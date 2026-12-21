@@ -83,11 +83,11 @@ export function RevealOnScroll({
 
 export function AnimatedPageShell({ children }: { children: ReactNode }) {
   return (
-    <div className="plexus-sphere-backdrop relative min-h-[70vh] overflow-x-clip animate-page-enter">
-      <div className="pointer-events-none fixed inset-0 z-0 opacity-45">
+    <div className="plexus-sphere-backdrop relative min-h-[70vh] overflow-x-clip">
+      <div className="pointer-events-none fixed inset-0 z-[1] h-screen w-screen opacity-65">
         <PlexusGeodesicSphere variant="background" className="h-full w-full" />
       </div>
-      <div className="relative z-10">{children}</div>
+      <div className="relative z-10 animate-page-enter">{children}</div>
     </div>
   );
 }

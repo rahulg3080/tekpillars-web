@@ -102,8 +102,10 @@ export function PlexusGeodesicSphere({
     const { vertices, edges } = buildGeodesicSphere(variant === "hero" ? 2 : 1);
     let rafId = 0;
     let angleY = 0;
-    let angleX = 0.32;
+    const angleX = 0.28;
     let scrollOffset = 0;
+    let cssW = window.innerWidth || 1280;
+    let cssH = window.innerHeight || 720;
 
     const onScroll = () => {
       const doc = document.documentElement;
@@ -115,28 +117,32 @@ export function PlexusGeodesicSphere({
 
     const resize = () => {
       const parent = canvas.parentElement;
-      if (!parent) return;
-      const rect = parent.getBoundingClientRect();
+      const rect = parent?.getBoundingClientRect();
+      cssW = Math.max(1, Math.floor(rect?.width || window.innerWidth || 1280));
+      cssH = Math.max(1, Math.floor(rect?.height || window.innerHeight || 720));
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-      canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+      canvas.width = Math.floor(cssW * dpr);
+      canvas.height = Math.floor(cssH * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
     resize();
+
+    const ro =
+      typeof ResizeObserver !== "undefined" && canvas.parentElement
+        ? new ResizeObserver(resize)
+        : null;
+    if (ro && canvas.parentElement) ro.observe(canvas.parentElement);
     window.addEventListener("resize", resize);
 
     const render = () => {
-      const parent = canvas.parentElement;
-      const w = parent ? parent.clientWidth : 400;
-      const h = parent ? parent.clientHeight : 400;
-      ctx.clearRect(0, 0, w, h);
+      ctx.clearRect(0, 0, cssW, cssH);
 
       if (!prefersReduced) {
-        angleY += variant === "hero" ? 0.0045 : 0.0022;
+        angleY += variant === "hero" ? 0.0055 : 0.0028;
       }
 
-      const rotY = angleY + scrollOffset * Math.PI * 1.4;
-      const rotX = angleX + (scrollOffset - 0.5) * 0.45;
+      const rotY = angleY + scrollOffset * Math.PI * 1.3;
+      const rotX = angleX + (scrollOffset - 0.5) * 0.35;
       const cosY = Math.cos(rotY);
       const sinY = Math.sin(rotY);
       const cosX = Math.cos(rotX);
@@ -144,11 +150,11 @@ export function PlexusGeodesicSphere({
 
       const radius =
         variant === "hero"
-          ? Math.min(w, h) * 0.42
-          : Math.min(w, h) * 0.48;
-      const fov = radius * 2.8;
-      const cx = w / 2;
-      const cy = h / 2;
+          ? Math.min(cssW, cssH) * 0.46
+          : Math.min(cssW, cssH) * 0.44;
+      const fov = radius * 2.7;
+      const cx = variant === "background" ? cssW * 0.84 : cssW * 0.54;
+      const cy = variant === "background" ? cssH * 0.46 : cssH * 0.5;
 
       const projected = vertices.map((v) => {
         const x1 = v.x * cosY - v.z * sinY;
@@ -165,28 +171,32 @@ export function PlexusGeodesicSphere({
         };
       });
 
-      // Edges (plexus wireframe)
-      ctx.lineWidth = variant === "hero" ? 1.15 : 0.85;
+      ctx.lineWidth = variant === "hero" ? 1.3 : 1;
       for (const [a, b] of edges) {
         const pa = projected[a];
         const pb = projected[b];
         const depth = (pa.z + pb.z) * 0.5;
         const alpha = Math.max(
-          0.04,
-          Math.min(variant === "hero" ? 0.52 : 0.22, (depth + 1) * (variant === "hero" ? 0.28 : 0.12))
+          0.08,
+          Math.min(variant === "hero" ? 0.72 : 0.38, (depth + 1) * (variant === "hero" ? 0.36 : 0.2))
         );
-        ctx.strokeStyle = `rgba(110, 231, 183, ${alpha.toFixed(3)})`;
+        ctx.strokeStyle =
+          variant === "hero"
+            ? `rgba(16, 185, 129, ${alpha.toFixed(3)})`
+            : `rgba(110, 231, 183, ${alpha.toFixed(3)})`;
         ctx.beginPath();
         ctx.moveTo(pa.x, pa.y);
         ctx.lineTo(pb.x, pb.y);
         ctx.stroke();
       }
 
-      // Nodes (connected-nodes points)
       for (const p of projected) {
-        const alpha = Math.max(0.12, Math.min(0.95, (p.z + 1) * 0.48));
-        const r = (variant === "hero" ? 2.4 : 1.7) * p.scale;
-        ctx.fillStyle = `rgba(167, 243, 208, ${alpha.toFixed(3)})`;
+        const alpha = Math.max(0.2, Math.min(0.95, (p.z + 1) * 0.48));
+        const r = (variant === "hero" ? 2.5 : 1.9) * p.scale;
+        ctx.fillStyle =
+          variant === "hero"
+            ? `rgba(5, 150, 105, ${alpha.toFixed(3)})`
+            : `rgba(167, 243, 208, ${alpha.toFixed(3)})`;
         ctx.beginPath();
         ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
         ctx.fill();
@@ -201,6 +211,7 @@ export function PlexusGeodesicSphere({
 
     return () => {
       window.cancelAnimationFrame(rafId);
+      ro?.disconnect();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", resize);
     };
@@ -211,7 +222,7 @@ export function PlexusGeodesicSphere({
       ref={canvasRef}
       aria-hidden="true"
       data-plexus-sphere={variant}
-      className={`pointer-events-none select-none ${className}`}
+      className={`pointer-events-none block h-full w-full select-none ${className}`}
     />
   );
 }
