@@ -47,7 +47,7 @@ export default function SolutionsPage() {
 
               <div className="lg:col-span-7">
                 <span className="font-mono text-xs font-semibold text-emerald-400">
-                  0{index + 1} / PRACTICE AREA
+                  PRACTICE AREA
                 </span>
                 <h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl">
                   {solution.title}

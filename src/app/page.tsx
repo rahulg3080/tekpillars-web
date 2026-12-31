@@ -76,7 +76,7 @@ export default function HomePage() {
         <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
-              <span>Sector 62, Noida • AI, Cloud &amp; Product Engineering</span>
+              <span>Sector TZ-4, Noida • AI, Cloud &amp; Product Engineering</span>
             </div>
 
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl sm:leading-[1.08]">

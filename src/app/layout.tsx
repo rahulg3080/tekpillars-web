@@ -56,7 +56,7 @@ const organizationJsonLd = {
     "Noida-based software engineering team building production RAG systems, cloud-native platforms, and high-conversion digital products for enterprises and fast-growing brands.",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Sector 62",
+    streetAddress: "Sector TZ-4",
     addressLocality: "Noida",
     addressRegion: "Uttar Pradesh",
     postalCode: "201309",

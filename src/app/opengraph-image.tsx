@@ -106,7 +106,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>tekpillars.com</span>
-          <span>Sector 62, Noida • Global Delivery</span>
+          <span>Sector TZ-4, Noida • Global Delivery</span>
         </div>
       </div>
     ),
