@@ -1,11 +1,79 @@
 @import "tailwindcss";
 
-:root {
-  color-scheme: dark;
-  --plexus-sphere-accent: #6ee7b7;
-  --plexus-sphere-node: #a7f3d0;
-  --plexus-sphere-line: rgba(110, 231, 183, 0.24);
+/* Palette: #80A2FF header and footer, white pages, #FCF9F2 cards,
+   navy headings, blue body text, amber accent. */
+@theme {
+  --color-slate-950: #80a2ff; /* page background */
+  --color-slate-900: #11589f; /* cards, panels */
+  --color-slate-800: #2a6fb5; /* borders, chips */
+  --color-slate-700: #3d7fc0;
+  --color-slate-500: #ffffff; /* muted text */
+  --color-slate-400: #ffffff; /* secondary text */
+  --color-slate-300: #ffffff; /* body text */
+
+  --color-emerald-50: #fff8e8;
+  --color-emerald-100: #ffefc7;
+  --color-emerald-200: #ffe3a0;
+  --color-emerald-300: #ffd470;
+  --color-emerald-400: #ffc247; /* main accent */
+  --color-emerald-500: #f5a81c;
+  --color-emerald-600: #c98208;
+  --color-emerald-700: #8f5a00; /* accent text on white */
+  --color-emerald-800: #714700;
+  --color-emerald-950: #5a3a05;
+
+  --color-sky-400: #8fdcff;
+  --color-sky-500: #5cc8fa;
 }
+
+:root {
+  color-scheme: light;
+  --plexus-sphere-accent: #c98208;
+  --plexus-sphere-node: #f5a81c;
+  --plexus-sphere-line: rgba(201, 130, 8, 0.24);
+}
+
+body {
+  background-color: #ffffff;
+}
+
+/* Everything between the header and footer is light */
+main {
+  color: #0b2a52;
+  --color-white: #0b2a52;      /* "text-white" headings become navy */
+  --color-slate-950: #ffffff;  /* page background */
+  --color-slate-900: #fcf9f2;  /* cards and panels */
+  --color-slate-800: #ffe3a0;  /* borders and chips */
+  --color-slate-700: #3d7fc0;
+  --color-slate-600: #3d7fc0;
+  --color-slate-500: #3d7fc0;
+  --color-slate-400: #3d7fc0;
+  --color-slate-300: #3d7fc0;  /* body text */
+  --color-slate-200: #1f4f86;
+  --color-slate-100: #0b2a52;
+  --color-emerald-950: #ffd470;
+}
+
+main .bg-white { background-color: #ffffff; }
+main .bg-slate-50,
+main .bg-emerald-50\/40 { background-color: #fcf9f2; }
+main .border-slate-700 { border-color: #ffe3a0; }
+main a.bg-white.text-slate-950 { background-color: #ffc247; }
+
+/* Navy text for headings on white and for buttons */
+.text-slate-950,
+main .text-slate-900 { color: #0b2a52; }
+
+/* Pale accent text would vanish on white, so use brown */
+main .text-emerald-200,
+main .text-emerald-300,
+main .text-emerald-300\/90,
+main .text-emerald-400,
+main .text-amber-200 { color: #8f5a00; }
+main .text-sky-400 { color: #1f6fb5; }
+
+footer .text-emerald-300,
+footer .text-emerald-400 { color: #ffffff; }
 
 @keyframes floatSlow {
   0%, 100% {
@@ -58,10 +126,10 @@
 
 .plexus-sphere-backdrop {
   background-image:
-    radial-gradient(circle at 18% 12%, rgba(16, 185, 129, 0.14), transparent 36%),
-    radial-gradient(circle at 84% 24%, rgba(110, 231, 183, 0.12), transparent 38%),
-    linear-gradient(to right, rgba(110, 231, 183, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(110, 231, 183, 0.05) 1px, transparent 1px);
+    radial-gradient(circle at 18% 12%, rgba(245, 168, 28, 0.14), transparent 36%),
+    radial-gradient(circle at 84% 24%, rgba(255, 212, 112, 0.12), transparent 38%),
+    linear-gradient(to right, rgba(201, 130, 8, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 130, 8, 0.06) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
   animation: meshDrift 18s linear infinite;
 }
@@ -81,11 +149,11 @@
 .spine-beam {
   background: linear-gradient(
     180deg,
-    rgba(110, 231, 183, 0.15) 0%,
-    rgba(110, 231, 183, 0.95) 35%,
-    rgba(167, 243, 208, 1) 50%,
-    rgba(16, 185, 129, 0.85) 75%,
-    rgba(16, 185, 129, 0.15) 100%
+    rgba(255, 212, 112, 0.15) 0%,
+    rgba(255, 212, 112, 0.95) 35%,
+    rgba(255, 227, 160, 1) 50%,
+    rgba(245, 168, 28, 0.85) 75%,
+    rgba(245, 168, 28, 0.15) 100%
   );
   background-size: 100% 200%;
   animation: beamFlow 4.5s linear infinite;
@@ -99,4 +167,25 @@
   .spine-beam {
     animation: none;
   }
+}
+
+/* White buttons and highlights in place of amber */
+.bg-emerald-400,
+.bg-emerald-300,
+main a.bg-white.text-slate-950 {
+  background-color: #ffffff;
+  color: #0b2a52;
+}
+
+/* Outline so white buttons stay visible on white pages */
+main .bg-emerald-400,
+main .bg-emerald-300,
+main a.bg-white.text-slate-950,
+.bg-emerald-400.fixed {
+  box-shadow: 0 0 0 2px #80a2ff;
+}
+
+.bg-emerald-400:hover,
+main a.bg-white.text-slate-950:hover {
+  background-color: #fcf9f2;
 }

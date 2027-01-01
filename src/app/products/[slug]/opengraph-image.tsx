@@ -35,9 +35,9 @@ export default async function ProductOpenGraphImage({
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#020617",
+          backgroundColor: "#0b4a8b",
           backgroundImage:
-            "radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.24), transparent 50%)",
+            "radial-gradient(circle at 85% 20%, rgba(245, 168, 28, 0.24), transparent 50%)",
           padding: "64px 72px",
           color: "#f8fafc",
           fontFamily: "sans-serif",
@@ -53,17 +53,17 @@ export default async function ProductOpenGraphImage({
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ display: "flex", alignItems: "center", fontSize: 34, fontWeight: 800 }}>
               <span>tekpillars</span>
-              <span style={{ color: "#34d399" }}>.</span>
+              <span style={{ color: "#ffc247" }}>.</span>
             </div>
-            <span style={{ fontSize: 15, color: "#94a3b8" }}>Intelligent solutions</span>
+            <span style={{ fontSize: 15, color: "#cbddf2" }}>Intelligent solutions</span>
           </div>
 
           <div style={{ display: "flex", gap: "12px" }}>
             <div
               style={{
-                backgroundColor: "rgba(16, 185, 129, 0.16)",
-                border: "1px solid rgba(16, 185, 129, 0.45)",
-                color: "#6ee7b7",
+                backgroundColor: "rgba(245, 168, 28, 0.16)",
+                border: "1px solid rgba(245, 168, 28, 0.45)",
+                color: "#ffd470",
                 padding: "8px 18px",
                 borderRadius: "9999px",
                 fontSize: 18,
@@ -74,8 +74,8 @@ export default async function ProductOpenGraphImage({
             </div>
             <div
               style={{
-                backgroundColor: "#0f172a",
-                border: "1px solid #334155",
+                backgroundColor: "#11589f",
+                border: "1px solid #3d7fc0",
                 color: "#e2e8f0",
                 padding: "8px 18px",
                 borderRadius: "9999px",
@@ -105,7 +105,7 @@ export default async function ProductOpenGraphImage({
               marginTop: "20px",
               fontSize: 30,
               lineHeight: 1.35,
-              color: "#6ee7b7",
+              color: "#ffd470",
               fontWeight: 600,
             }}
           >
@@ -118,7 +118,7 @@ export default async function ProductOpenGraphImage({
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            borderTop: "1px solid #1e293b",
+            borderTop: "1px solid #2a6fb5",
             paddingTop: "24px",
           }}
         >
@@ -127,8 +127,8 @@ export default async function ProductOpenGraphImage({
               <div
                 key={tech}
                 style={{
-                  backgroundColor: "#0f172a",
-                  border: "1px solid #1e293b",
+                  backgroundColor: "#11589f",
+                  border: "1px solid #2a6fb5",
                   color: "#cbd5e1",
                   padding: "6px 14px",
                   borderRadius: "8px",
@@ -139,7 +139,7 @@ export default async function ProductOpenGraphImage({
               </div>
             ))}
           </div>
-          <span style={{ fontSize: 20, color: "#94a3b8" }}>
+          <span style={{ fontSize: 20, color: "#cbddf2" }}>
             tekpillars.com/products/{slug}
           </span>
         </div>

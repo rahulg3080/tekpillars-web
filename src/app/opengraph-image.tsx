@@ -17,9 +17,9 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#020617",
+          backgroundColor: "#0b4a8b",
           backgroundImage:
-            "radial-gradient(circle at 88% 18%, rgba(14, 165, 233, 0.22), transparent 45%), radial-gradient(circle at 12% 85%, rgba(16, 185, 129, 0.16), transparent 45%)",
+            "radial-gradient(circle at 88% 18%, rgba(14, 165, 233, 0.22), transparent 45%), radial-gradient(circle at 12% 85%, rgba(245, 168, 28, 0.16), transparent 45%)",
           padding: "64px 72px",
           color: "#f8fafc",
           fontFamily: "sans-serif",
@@ -37,7 +37,7 @@ export default function OpenGraphImage() {
               <span>tekpillars</span>
               <span style={{ color: "#0284c7" }}>.</span>
             </div>
-            <span style={{ fontSize: 16, color: "#94a3b8" }}>Intelligent solutions</span>
+            <span style={{ fontSize: 16, color: "#cbddf2" }}>Intelligent solutions</span>
           </div>
 
           <div style={{ display: "flex", gap: "12px" }}>
@@ -56,9 +56,9 @@ export default function OpenGraphImage() {
             </div>
             <div
               style={{
-                backgroundColor: "rgba(16, 185, 129, 0.14)",
-                border: "1px solid rgba(16, 185, 129, 0.4)",
-                color: "#6ee7b7",
+                backgroundColor: "rgba(245, 168, 28, 0.14)",
+                border: "1px solid rgba(245, 168, 28, 0.4)",
+                color: "#ffd470",
                 padding: "8px 18px",
                 borderRadius: "9999px",
                 fontSize: 18,
@@ -99,10 +99,10 @@ export default function OpenGraphImage() {
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            borderTop: "1px solid #1e293b",
+            borderTop: "1px solid #2a6fb5",
             paddingTop: "24px",
             fontSize: 20,
-            color: "#94a3b8",
+            color: "#cbddf2",
           }}
         >
           <span>tekpillars.com</span>

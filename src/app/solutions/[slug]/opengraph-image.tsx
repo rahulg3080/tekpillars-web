@@ -34,7 +34,7 @@ export default async function SolutionOpenGraphImage({
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#020617",
+          backgroundColor: "#0b4a8b",
           backgroundImage:
             "radial-gradient(circle at 86% 18%, rgba(56, 189, 248, 0.25), transparent 50%)",
           padding: "64px 72px",
@@ -54,7 +54,7 @@ export default async function SolutionOpenGraphImage({
               <span>tekpillars</span>
               <span style={{ color: "#0284c7" }}>.</span>
             </div>
-            <span style={{ fontSize: 15, color: "#94a3b8" }}>Intelligent solutions</span>
+            <span style={{ fontSize: 15, color: "#cbddf2" }}>Intelligent solutions</span>
           </div>
 
           <div
@@ -102,7 +102,7 @@ export default async function SolutionOpenGraphImage({
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            borderTop: "1px solid #1e293b",
+            borderTop: "1px solid #2a6fb5",
             paddingTop: "24px",
           }}
         >
@@ -111,8 +111,8 @@ export default async function SolutionOpenGraphImage({
               <div
                 key={tech}
                 style={{
-                  backgroundColor: "#0f172a",
-                  border: "1px solid #1e293b",
+                  backgroundColor: "#11589f",
+                  border: "1px solid #2a6fb5",
                   color: "#cbd5e1",
                   padding: "6px 14px",
                   borderRadius: "8px",
@@ -123,7 +123,7 @@ export default async function SolutionOpenGraphImage({
               </div>
             ))}
           </div>
-          <span style={{ fontSize: 20, color: "#94a3b8" }}>
+          <span style={{ fontSize: 20, color: "#cbddf2" }}>
             tekpillars.com/solutions/{slug}
           </span>
         </div>

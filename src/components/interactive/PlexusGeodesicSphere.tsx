@@ -182,8 +182,8 @@ export function PlexusGeodesicSphere({
         );
         ctx.strokeStyle =
           variant === "hero"
-            ? `rgba(16, 185, 129, ${alpha.toFixed(3)})`
-            : `rgba(110, 231, 183, ${alpha.toFixed(3)})`;
+            ? `rgba(245, 168, 28, ${alpha.toFixed(3)})`
+            : `rgba(245, 168, 28, ${alpha.toFixed(3)})`;
         ctx.beginPath();
         ctx.moveTo(pa.x, pa.y);
         ctx.lineTo(pb.x, pb.y);
@@ -195,8 +195,8 @@ export function PlexusGeodesicSphere({
         const r = (variant === "hero" ? 2.5 : 1.9) * p.scale;
         ctx.fillStyle =
           variant === "hero"
-            ? `rgba(5, 150, 105, ${alpha.toFixed(3)})`
-            : `rgba(167, 243, 208, ${alpha.toFixed(3)})`;
+            ? `rgba(201, 130, 8, ${alpha.toFixed(3)})`
+            : `rgba(201, 130, 8, ${alpha.toFixed(3)})`;
         ctx.beginPath();
         ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
         ctx.fill();
